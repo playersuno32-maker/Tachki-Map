@@ -1,6 +1,8 @@
 # Карта: первые 3D-модели
-- [Сервисная станция Mesa 27](mesa_27_service.glb): мастерская, навес, колонки и вывеска.
-- [Кактус](saguaro_cactus.glb) и [группа скал](mesa_rock_cluster.glb): отдельные объекты окружения.
+
+- [Сервисная станция Mesa 27](mesa_27_service.glb): временный объект для черновой карты, не будущая заправка по мультфильму.
+- [Кактус](saguaro_cactus.glb) и [группа скал](mesa_rock_cluster.glb): исходные объекты окружения.
+- [Новые варианты пустыни](VARIANTS.md).
 - [Исходный генератор для Blender](build_environment.py).
 - [Главный репозиторий проекта](https://github.com/playersuno32-maker/Tachki).
 
